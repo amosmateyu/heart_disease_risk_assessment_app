@@ -1,0 +1,2 @@
+# heart_disease_risk_assessment_app
+The Heart Disease Risk Assessment app is designed to be used in villages to evaluate people’s risk of heart disease. If individuals are found to have a high risk, they will be referred to a hospital to receive specialized treatment from a cardiologist. This enables early detection of heart disease. The app is intended for use by Health Surveillance Assistants (HSAs) in Malawi.
